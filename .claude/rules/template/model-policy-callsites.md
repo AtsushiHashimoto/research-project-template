@@ -21,6 +21,7 @@ paths:
 | `implementation` | コードの実装・修正 | opus |
 | `verification` | 実装と仕様の突き合わせ、コードレビュー、整合性チェック | opus |
 | `mechanical` | 集計・分類・フォーマット確認 | haiku |
+| `naive-reader` | 論文の原稿を、経緯を知らない・頑張らない読者として読む。わざと低いモデル。fallback なし（無効なら呼び出し側が止まる） | haiku |
 
 未定義の role は `inherit`（セッションのモデルを継承）になります。
 
@@ -50,6 +51,7 @@ paths:
 | `/issue-backlog` Phase 2（着手可能項目の特定） | `mechanical` |
 | `/issue-unblock` Phase 2（ブロッカー分類） | `mechanical` |
 | `/issue-unblock` Phase 3（Gap 分析） | `mechanical` |
+| `/paper-explore`「読者役に読ませる」（`/paper-goal-review` の手順 8 から使う） | `naive-reader` |
 
 **この表は実装と一致していること。** 追加・変更したら対応する SKILL.md 側の
 `resolve-model.sh <role>` 呼び出しも同時に更新する（片側だけ直さない）。
