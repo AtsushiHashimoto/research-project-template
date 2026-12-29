@@ -40,6 +40,11 @@
       "fallback": [
         "sonnet"
       ]
+    },
+    "naive-reader": {
+      "description": "論文の原稿を、経緯を知らない・頑張らない読者として読む役。わざと低いモデルにする（強いモデルは足りない所を補って読む）。fallback は置かない。primary が無効だと inherit が返るので、呼び出し側のスキル（/paper-explore）が inherit か primary・overrides と違う結果なら止まる",
+      "primary": "haiku",
+      "fallback": []
     }
   },
   "disabled": [],
@@ -66,6 +71,10 @@
           "fallback": []
         },
         "mechanical": {
+          "primary": "inherit",
+          "fallback": []
+        },
+        "naive-reader": {
           "primary": "inherit",
           "fallback": []
         }
